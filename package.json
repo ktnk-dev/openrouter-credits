@@ -1,0 +1,43 @@
+{
+  "name": "openrouter-credits",
+  "displayName": "OpenRouter Credits",
+  "description": "Shows remaining OpenRouter credits in the status bar.",
+  "version": "0.0.1",
+  "publisher": "your-publisher",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:openrouter.setToken"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "openrouter.setToken",
+        "title": "Set OpenRouter API Token"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "OpenRouter Settings",
+      "properties": {
+        "openrouter.apiKey": {
+          "type": "string",
+          "description": "OpenRouter API token (sk-...).",
+          "default": "",
+          "scope": "global"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.95.0",
+    "typescript": "^5.0.0"
+  }
+}
