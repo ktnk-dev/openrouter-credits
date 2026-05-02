@@ -25,6 +25,8 @@
 
 > [!CAUTION]
 > This project was fully vibe-coded just for fun
+>
 > Model: `gpt-oss-120b`
-> Cost: `$0.012046`
+>
+> Cost: `$0.012391`
 
