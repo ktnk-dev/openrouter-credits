@@ -1,13 +1,13 @@
 # OpenRouterCredits
 
->A lightweight VS Code extension that displays your OpenRouter credit usage.
+> A lightweight VS Code extension that displays your OpenRouter credit usage.
 
 ## Installation
 
 1. Clone the repository:
 	```bash
-	git clone https://github.com/yourusername/OpenRouterCredits.git
-	cd OpenRouterCredits
+	git clone https://github.com/ktnk-dev/openrouter-credits.git
+	cd openrouter-credits
 	```
 2. Install dependencies:
 	```bash
