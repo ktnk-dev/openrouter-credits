@@ -23,7 +23,7 @@
 ## Usage
 - Use command "openrouter.setToken" or click on "Openrouter: ..." on status bar
 
-> ![CAUTION]
+> [!CAUTION]
 > This project was fully vibe-coded just for fun
 > Model: `gpt-oss-120b`
 > Cost: `$0.012046`
