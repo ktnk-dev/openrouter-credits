@@ -18,9 +18,7 @@
 	vsce package
 	```
 4. Install the generated `.vsix` file in VS Code:
-	```bash
-	code --install-extension openroutercredits-*.vsix
-	```
+	Open Extension tab > click on three dots > "Install from VSIX..."
 
 ## Usage
 - Use command "openrouter.setToken" or click on "Openrouter: ..." on status bar
