@@ -87,8 +87,9 @@ function activate(context) {
     updateStatusBar(statusBarItem);
     statusBarItem.show();
 
-    // Refresh every X minute
-    const minutes = 1
+    // Refresh every X minute (configurable)
+    const config = vscode.workspace.getConfiguration('openrouter');
+    const minutes = config.get('refreshInterval', 1);
     const interval = setInterval(() => updateStatusBar(statusBarItem), minutes * 60 * 1000);
     context.subscriptions.push({ dispose: () => clearInterval(interval) });
 }

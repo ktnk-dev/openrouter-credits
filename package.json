@@ -2,7 +2,7 @@
   "name": "openrouter-credits",
   "displayName": "OpenRouter Credits",
   "description": "Shows remaining OpenRouter credits in the status bar.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "ktnk-dev",
   "repository": {
     "type": "git",
@@ -32,7 +32,14 @@
           "description": "OpenRouter API token (sk-...).",
           "default": "",
           "scope": "global"
-        }
+          },
+          "openrouter.refreshInterval": {
+            "type": "number",
+            "description": "Refresh interval for OpenRouter credits (minutes).",
+            "default": 1,
+            "minimum": 0.1,
+            "scope": "global"
+          }
       }
     }
   },
