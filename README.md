@@ -1,0 +1,32 @@
+# OpenRouterCredits
+
+>A lightweight VS Code extension that displays your OpenRouter credit usage.
+
+## Installation
+
+1. Clone the repository:
+	```bash
+	git clone https://github.com/yourusername/OpenRouterCredits.git
+	cd OpenRouterCredits
+	```
+2. Install dependencies:
+	```bash
+	npm install
+	```
+3. Package the extension:
+	```bash
+	vsce package
+	```
+4. Install the generated `.vsix` file in VS Code:
+	```bash
+	code --install-extension openroutercredits-*.vsix
+	```
+
+## Usage
+- Use command "openrouter.setToken" or click on "Openrouter: ..." on status bar
+
+> ![CAUTION]
+> This project was fully vibe-coded just for fun
+> Model: `gpt-oss-120b`
+> Cost: `$0.012046`
+

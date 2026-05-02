@@ -3,7 +3,11 @@
   "displayName": "OpenRouter Credits",
   "description": "Shows remaining OpenRouter credits in the status bar.",
   "version": "0.0.1",
-  "publisher": "your-publisher",
+  "publisher": "ktnk-dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ktnk-dev/openrouter-credits.git"
+  },
   "engines": {
     "vscode": "^1.95.0"
   },
@@ -32,12 +36,5 @@
       }
     }
   },
-  "scripts": {
-    "vscode:prepublish": "npm run compile",
-    "compile": "tsc -p ./"
-  },
-  "devDependencies": {
-    "@types/vscode": "^1.95.0",
-    "typescript": "^5.0.0"
-  }
+  "scripts": {}
 }
